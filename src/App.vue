@@ -6,4 +6,8 @@ import MainContainer from './components/MainContainer.vue'
   <MainContainer />
 </template>
 
-<style scoped></style>
+<style>
+body {
+  background-color: black;
+}
+</style>
